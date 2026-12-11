@@ -1,52 +1,52 @@
 {
   "frankfurter": {
     "provider": "frankfurter",
-    "lastAttemptAt": "2026-12-10T23:06:24.073Z",
-    "lastSuccessAt": "2026-12-10T23:06:24.073Z",
+    "lastAttemptAt": "2026-12-11T23:43:38.524Z",
+    "lastSuccessAt": "2026-12-11T23:43:38.524Z",
     "lastErrorAt": null,
     "lastError": null,
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-10",
+    "windowDate": "2026-12-11",
     "requestsInWindow": 2
   },
   "gold-api": {
     "provider": "gold-api",
-    "lastAttemptAt": "2026-12-11T15:00:17.974Z",
-    "lastSuccessAt": "2026-12-11T15:00:17.974Z",
+    "lastAttemptAt": "2026-12-11T23:43:39.219Z",
+    "lastSuccessAt": "2026-12-11T23:43:39.219Z",
     "lastErrorAt": null,
     "lastError": null,
     "consecutiveFailures": 0,
     "windowDate": "2026-12-11",
-    "requestsInWindow": 8
+    "requestsInWindow": 12
   },
   "coingecko": {
     "provider": "coingecko",
-    "lastAttemptAt": "2026-12-11T15:00:18.864Z",
-    "lastSuccessAt": "2026-12-11T15:00:18.864Z",
+    "lastAttemptAt": "2026-12-11T23:43:39.329Z",
+    "lastSuccessAt": "2026-12-11T23:43:39.329Z",
     "lastErrorAt": "2026-09-30T00:25:44.276Z",
     "lastError": "HTTP 403 for https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1&price_change_percentage=24h: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR",
     "consecutiveFailures": 0,
     "windowDate": "2026-12-11",
-    "requestsInWindow": 2
+    "requestsInWindow": 3
   },
   "fred": {
     "provider": "fred",
-    "lastAttemptAt": "2026-12-10T23:07:15.734Z",
-    "lastSuccessAt": "2026-12-10T23:07:15.734Z",
+    "lastAttemptAt": "2026-12-11T23:44:30.815Z",
+    "lastSuccessAt": "2026-12-11T23:44:30.815Z",
     "lastErrorAt": "2026-10-21T20:41:52.456Z",
     "lastError": "every FRED series failed — FEDFUNDS: no usable observations; CPIAUCSL: no usable observations; UNRATE: no usable observations; DGS10: no usable observations; DGS2: no usable observations; M2SL: no usable observations",
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-10",
+    "windowDate": "2026-12-11",
     "requestsInWindow": 6
   },
   "nasdaq": {
     "provider": "nasdaq",
-    "lastAttemptAt": "2026-12-11T15:01:08.294Z",
-    "lastSuccessAt": "2026-12-11T15:01:08.294Z",
+    "lastAttemptAt": "2026-12-11T23:45:19.129Z",
+    "lastSuccessAt": "2026-12-11T23:45:19.129Z",
     "lastErrorAt": null,
     "lastError": null,
     "consecutiveFailures": 0,
     "windowDate": "2026-12-11",
-    "requestsInWindow": 38
+    "requestsInWindow": 57
   }
 }
