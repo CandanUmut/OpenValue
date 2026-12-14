@@ -11,23 +11,23 @@
   },
   "gold-api": {
     "provider": "gold-api",
-    "lastAttemptAt": "2026-12-13T21:56:03.448Z",
-    "lastSuccessAt": "2026-12-13T21:56:03.448Z",
+    "lastAttemptAt": "2026-12-14T05:03:24.879Z",
+    "lastSuccessAt": "2026-12-14T05:03:24.879Z",
     "lastErrorAt": null,
     "lastError": null,
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-13",
-    "requestsInWindow": 12
+    "windowDate": "2026-12-14",
+    "requestsInWindow": 4
   },
   "coingecko": {
     "provider": "coingecko",
-    "lastAttemptAt": "2026-12-13T21:56:03.575Z",
-    "lastSuccessAt": "2026-12-13T21:56:03.575Z",
+    "lastAttemptAt": "2026-12-14T05:03:25.040Z",
+    "lastSuccessAt": "2026-12-14T05:03:25.040Z",
     "lastErrorAt": "2026-09-30T00:25:44.276Z",
     "lastError": "HTTP 403 for https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1&price_change_percentage=24h: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR",
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-13",
-    "requestsInWindow": 3
+    "windowDate": "2026-12-14",
+    "requestsInWindow": 1
   },
   "fred": {
     "provider": "fred",
@@ -41,12 +41,12 @@
   },
   "nasdaq": {
     "provider": "nasdaq",
-    "lastAttemptAt": "2026-12-13T21:57:48.951Z",
-    "lastSuccessAt": "2026-12-13T21:57:48.951Z",
+    "lastAttemptAt": "2026-12-14T05:04:13.884Z",
+    "lastSuccessAt": "2026-12-14T05:04:13.884Z",
     "lastErrorAt": null,
     "lastError": null,
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-13",
-    "requestsInWindow": 57
+    "windowDate": "2026-12-14",
+    "requestsInWindow": 19
   }
 }
