@@ -288,14 +288,14 @@
     "retiredAt": null
   },
   {
-    "id": "crypto:near",
-    "symbol": "NEAR",
-    "name": "NEAR Protocol",
+    "id": "crypto:ripple-usd",
+    "symbol": "RLUSD",
+    "name": "Ripple USD",
     "category": "crypto",
-    "unit": "1 NEAR",
+    "unit": "1 RLUSD",
     "quoteCurrency": "USD",
     "source": "coingecko",
-    "sourceSymbol": "near",
+    "sourceSymbol": "ripple-usd",
     "sortOrder": 24,
     "retiredAt": null
   },
@@ -312,14 +312,14 @@
     "retiredAt": null
   },
   {
-    "id": "crypto:ripple-usd",
-    "symbol": "RLUSD",
-    "name": "Ripple USD",
+    "id": "crypto:near",
+    "symbol": "NEAR",
+    "name": "NEAR Protocol",
     "category": "crypto",
-    "unit": "1 RLUSD",
+    "unit": "1 NEAR",
     "quoteCurrency": "USD",
     "source": "coingecko",
-    "sourceSymbol": "ripple-usd",
+    "sourceSymbol": "near",
     "sortOrder": 26,
     "retiredAt": null
   },
