@@ -11,23 +11,23 @@
   },
   "gold-api": {
     "provider": "gold-api",
-    "lastAttemptAt": "2026-12-21T23:39:24.810Z",
-    "lastSuccessAt": "2026-12-21T23:39:24.810Z",
+    "lastAttemptAt": "2026-12-22T03:54:44.075Z",
+    "lastSuccessAt": "2026-12-22T03:54:44.075Z",
     "lastErrorAt": null,
     "lastError": null,
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-21",
-    "requestsInWindow": 16
+    "windowDate": "2026-12-22",
+    "requestsInWindow": 4
   },
   "coingecko": {
     "provider": "coingecko",
-    "lastAttemptAt": "2026-12-21T23:39:24.969Z",
-    "lastSuccessAt": "2026-12-21T23:39:24.969Z",
+    "lastAttemptAt": "2026-12-22T03:54:44.323Z",
+    "lastSuccessAt": "2026-12-22T03:54:44.323Z",
     "lastErrorAt": "2026-09-30T00:25:44.276Z",
     "lastError": "HTTP 403 for https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1&price_change_percentage=24h: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR",
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-21",
-    "requestsInWindow": 4
+    "windowDate": "2026-12-22",
+    "requestsInWindow": 1
   },
   "fred": {
     "provider": "fred",
@@ -41,12 +41,12 @@
   },
   "nasdaq": {
     "provider": "nasdaq",
-    "lastAttemptAt": "2026-12-22T00:19:50.814Z",
+    "lastAttemptAt": "2026-12-22T04:35:03.100Z",
     "lastSuccessAt": "2026-12-17T14:27:51.764Z",
-    "lastErrorAt": "2026-12-22T00:19:50.814Z",
+    "lastErrorAt": "2026-12-22T04:35:03.100Z",
     "lastError": "every symbol failed — SPY: The operation was aborted due to timeout; QQQ: The operation was aborted due to timeout; DIA: The operation was aborted due to timeout; IWM: The operation was aborted due to timeout; VT: The operation was aborted due to timeout; EFA: The operation was aborted due to timeout; EEM: The operation was aborted due to timeout; TLT: The operation was aborted due to timeout; HYG: The operation was aborted due to timeout; GLD: The operation was aborted due to timeout; USO: The ",
-    "consecutiveFailures": 25,
-    "windowDate": "2026-12-21",
+    "consecutiveFailures": 26,
+    "windowDate": "2026-12-22",
     "requestsInWindow": 0
   }
 }
