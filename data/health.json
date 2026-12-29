@@ -1,52 +1,52 @@
 {
   "frankfurter": {
     "provider": "frankfurter",
-    "lastAttemptAt": "2026-12-28T16:56:58.867Z",
-    "lastSuccessAt": "2026-12-28T16:56:58.867Z",
+    "lastAttemptAt": "2026-12-29T01:09:02.362Z",
+    "lastSuccessAt": "2026-12-29T01:09:02.362Z",
     "lastErrorAt": null,
     "lastError": null,
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-28",
+    "windowDate": "2026-12-29",
     "requestsInWindow": 2
   },
   "gold-api": {
     "provider": "gold-api",
-    "lastAttemptAt": "2026-12-28T17:44:59.413Z",
-    "lastSuccessAt": "2026-12-28T17:44:59.413Z",
+    "lastAttemptAt": "2026-12-29T01:09:02.795Z",
+    "lastSuccessAt": "2026-12-29T01:09:02.795Z",
     "lastErrorAt": null,
     "lastError": null,
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-28",
-    "requestsInWindow": 12
+    "windowDate": "2026-12-29",
+    "requestsInWindow": 4
   },
   "coingecko": {
     "provider": "coingecko",
-    "lastAttemptAt": "2026-12-28T17:44:59.573Z",
-    "lastSuccessAt": "2026-12-28T17:44:59.573Z",
+    "lastAttemptAt": "2026-12-29T01:09:02.993Z",
+    "lastSuccessAt": "2026-12-29T01:09:02.993Z",
     "lastErrorAt": "2026-09-30T00:25:44.276Z",
     "lastError": "HTTP 403 for https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1&price_change_percentage=24h: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR",
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-28",
-    "requestsInWindow": 3
+    "windowDate": "2026-12-29",
+    "requestsInWindow": 1
   },
   "fred": {
     "provider": "fred",
-    "lastAttemptAt": "2026-12-28T16:57:05.767Z",
-    "lastSuccessAt": "2026-12-28T16:57:05.767Z",
+    "lastAttemptAt": "2026-12-29T01:09:09.051Z",
+    "lastSuccessAt": "2026-12-29T01:09:09.051Z",
     "lastErrorAt": "2026-10-21T20:41:52.456Z",
     "lastError": "every FRED series failed — FEDFUNDS: no usable observations; CPIAUCSL: no usable observations; UNRATE: no usable observations; DGS10: no usable observations; DGS2: no usable observations; M2SL: no usable observations",
     "consecutiveFailures": 0,
-    "windowDate": "2026-12-28",
+    "windowDate": "2026-12-29",
     "requestsInWindow": 6
   },
   "nasdaq": {
     "provider": "nasdaq",
-    "lastAttemptAt": "2026-12-28T18:25:19.916Z",
+    "lastAttemptAt": "2026-12-29T01:49:28.886Z",
     "lastSuccessAt": "2026-12-17T14:27:51.764Z",
-    "lastErrorAt": "2026-12-28T18:25:19.916Z",
+    "lastErrorAt": "2026-12-29T01:49:28.886Z",
     "lastError": "every symbol failed — SPY: The operation was aborted due to timeout; QQQ: The operation was aborted due to timeout; DIA: The operation was aborted due to timeout; IWM: The operation was aborted due to timeout; VT: The operation was aborted due to timeout; EFA: The operation was aborted due to timeout; EEM: The operation was aborted due to timeout; TLT: The operation was aborted due to timeout; HYG: The operation was aborted due to timeout; GLD: The operation was aborted due to timeout; USO: The ",
-    "consecutiveFailures": 62,
-    "windowDate": "2026-12-28",
+    "consecutiveFailures": 63,
+    "windowDate": "2026-12-29",
     "requestsInWindow": 0
   }
 }
