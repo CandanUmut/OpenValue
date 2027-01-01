@@ -468,6 +468,18 @@
     "retiredAt": null
   },
   {
+    "id": "crypto:venice-token",
+    "symbol": "VVV",
+    "name": "Venice Token",
+    "category": "crypto",
+    "unit": "1 VVV",
+    "quoteCurrency": "USD",
+    "source": "coingecko",
+    "sourceSymbol": "venice-token",
+    "sortOrder": 39,
+    "retiredAt": null
+  },
+  {
     "id": "crypto:okb",
     "symbol": "OKB",
     "name": "OKB",
@@ -476,7 +488,7 @@
     "quoteCurrency": "USD",
     "source": "coingecko",
     "sourceSymbol": "okb",
-    "sortOrder": 39,
+    "sortOrder": 40,
     "retiredAt": null
   },
   {
@@ -488,18 +500,6 @@
     "quoteCurrency": "USD",
     "source": "coingecko",
     "sourceSymbol": "the-open-network",
-    "sortOrder": 40,
-    "retiredAt": null
-  },
-  {
-    "id": "crypto:venice-token",
-    "symbol": "VVV",
-    "name": "Venice Token",
-    "category": "crypto",
-    "unit": "1 VVV",
-    "quoteCurrency": "USD",
-    "source": "coingecko",
-    "sourceSymbol": "venice-token",
     "sortOrder": 41,
     "retiredAt": null
   },
